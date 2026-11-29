@@ -1,0 +1,27 @@
+project:
+  type: website
+  output-dir: _site
+  lib-dir: quarto-libs
+  resources:
+    - images/
+
+website:
+  title: Compendium
+  favicon: images/favicon.ico
+  navbar:
+    background: dark
+    left:
+      - href: index.qmd
+        text: Início
+      - href: index.qmd#notas-de-aula
+        text: Notas de aula
+      - href: sobre.qmd
+        text: Sobre
+
+lang: pt-BR
+
+format:
+  html:
+    css: styles.css
+    toc: true
+    smooth-scroll: true
