@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
 
 <meta charset="utf-8">
 <meta name="generator" content="quarto-1.8.26">
@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>Compendium</title>
+<title>O Compêndio de Ideias do Prof.&nbsp;Arnaldo – Compendium</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -23,24 +23,27 @@ ul.task-list li input[type="checkbox"] {
 </style>
 
 
-<script src="site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="site_libs/quarto-nav/headroom.min.js"></script>
-<script src="site_libs/clipboard/clipboard.min.js"></script>
-<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
-<script src="site_libs/quarto-search/fuse.min.js"></script>
-<script src="site_libs/quarto-search/quarto-search.js"></script>
+<script src="quarto-libs/quarto-nav/quarto-nav.js"></script>
+<script src="quarto-libs/quarto-nav/headroom.min.js"></script>
+<script src="quarto-libs/clipboard/clipboard.min.js"></script>
+<script src="quarto-libs/quarto-search/autocomplete.umd.js"></script>
+<script src="quarto-libs/quarto-search/fuse.min.js"></script>
+<script src="quarto-libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
-<script src="site_libs/quarto-html/quarto.js" type="module"></script>
-<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
-<script src="site_libs/quarto-html/axe/axe-check.js" type="module"></script>
-<script src="site_libs/quarto-html/popper.min.js"></script>
-<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
-<script src="site_libs/quarto-html/anchor.min.js"></script>
-<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-7ac2f9da8c2617a4fdd15004b4601015.css" rel="stylesheet" id="quarto-text-highlighting-styles">
-<script src="site_libs/bootstrap/bootstrap.min.js"></script>
-<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-54b216e3d8a713e81a6c282af7508f68.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="./images/favicon.ico" rel="icon">
+<script src="quarto-libs/quarto-listing/list.min.js"></script>
+<script src="quarto-libs/quarto-listing/quarto-listing.js"></script>
+<script src="quarto-libs/quarto-html/quarto.js" type="module"></script>
+<script src="quarto-libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="quarto-libs/quarto-html/axe/axe-check.js" type="module"></script>
+<script src="quarto-libs/quarto-html/popper.min.js"></script>
+<script src="quarto-libs/quarto-html/tippy.umd.min.js"></script>
+<script src="quarto-libs/quarto-html/anchor.min.js"></script>
+<link href="quarto-libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="quarto-libs/quarto-html/quarto-syntax-highlighting-587c61ba64f3a5504c4d52d930310e48.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="quarto-libs/bootstrap/bootstrap.min.js"></script>
+<link href="quarto-libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="quarto-libs/bootstrap/bootstrap-0ce8d37be092458bb656cddb22e8eba9.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -55,24 +58,81 @@ ul.task-list li input[type="checkbox"] {
   ],
   "show-item-context": false,
   "language": {
-    "search-no-results-text": "No results",
-    "search-matching-documents-text": "matching documents",
-    "search-copy-link-title": "Copy link to search",
-    "search-hide-matches-text": "Hide additional matches",
-    "search-more-match-text": "more match in this document",
-    "search-more-matches-text": "more matches in this document",
-    "search-clear-button-title": "Clear",
+    "search-no-results-text": "Nenhum resultado",
+    "search-matching-documents-text": "documentos correspondentes",
+    "search-copy-link-title": "Copiar link para a busca",
+    "search-hide-matches-text": "Esconder correspondências adicionais",
+    "search-more-match-text": "mais correspondência neste documento",
+    "search-more-matches-text": "mais correspondências neste documento",
+    "search-clear-button-title": "Limpar",
     "search-text-placeholder": "",
-    "search-detached-cancel-button-title": "Cancel",
-    "search-submit-button-title": "Submit",
-    "search-label": "Search"
+    "search-detached-cancel-button-title": "Cancelar",
+    "search-submit-button-title": "Enviar",
+    "search-label": "Procurar"
   }
 }</script>
+<script>
+
+  window.document.addEventListener("DOMContentLoaded", function (_event) {
+    const listingTargetEl = window.document.querySelector('#listing-notas .list');
+    if (!listingTargetEl) {
+      // No listing discovered, do not attach.
+      return; 
+    }
+
+    const options = {
+      valueNames: ['listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      
+      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
+    };
+
+    window['quarto-listings'] = window['quarto-listings'] || {};
+    window['quarto-listings']['listing-notas'] = new List('listing-notas', options);
+
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  });
+
+  window.addEventListener('hashchange',() => {
+    if (window['quarto-listing-loaded']) {
+      window['quarto-listing-loaded']();
+    }
+  })
+  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="styles.css">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2032%2032%22%3E%0A%3Crect%20width%3D%2232%22%20height%3D%2232%22%20rx%3D%226%22%20fill%3D%22%23fff%22%2F%3E%0A%3Cpath%20fill%3D%22%23141414%22%20d%3D%22M5%2024C3%2018%205%2012%208%209l1%202c2-5%207-6%2010-7l7-2c-1%207-3%2010-7%2012l3-1c-2%204-5%206-8%207l2%201c-4%202-7%204-11%208%202-7%206-14%2013-21-5%203-9%209-13%2016z%22%2F%3E%0A%3Cpath%20d%3D%22M5%2028c4%204%2013-4%2020-2%202%201%203%201%204%200%22%20fill%3D%22none%22%20stroke%3D%22%23141414%22%20stroke-width%3D%221.7%22%20stroke-linecap%3D%22round%22%2F%3E%0A%3C%2Fsvg%3E">
 </head>
 
 <body class="nav-fixed quarto-light">
@@ -86,19 +146,23 @@ ul.task-list li input[type="checkbox"] {
     <span class="navbar-title">Compendium</span>
     </a>
   </div>
-            <div id="quarto-search" class="" title="Search"></div>
-          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Toggle navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+            <div id="quarto-search" class="" title="Procurar"></div>
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" role="menu" aria-expanded="false" aria-label="Alternar de navegação" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
   <span class="navbar-toggler-icon"></span>
 </button>
           <div class="collapse navbar-collapse" id="navbarCollapse">
             <ul class="navbar-nav navbar-nav-scroll me-auto">
   <li class="nav-item">
     <a class="nav-link active" href="./index.html" aria-current="page"> 
-<span class="menu-text">Home</span></a>
+<span class="menu-text">Início</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="./index.html#notas-de-aula"> 
+<span class="menu-text">Notas de aula</span></a>
   </li>  
   <li class="nav-item">
     <a class="nav-link" href="./sobre.html"> 
-<span class="menu-text">Sobre: Arnaldo Gunzi</span></a>
+<span class="menu-text">Sobre</span></a>
   </li>  
 </ul>
           </div> <!-- /navcollapse -->
@@ -116,7 +180,7 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Nesta página</h2>
    
   <ul>
-  <li><a href="#casos-aplicados" id="toc-casos-aplicados" class="nav-link active" data-scroll-target="#casos-aplicados">Casos aplicados</a></li>
+  <li><a href="#notas-de-aula" id="toc-notas-de-aula" class="nav-link active" data-scroll-target="#notas-de-aula">Notas de aula</a></li>
   <li><a href="#blog" id="toc-blog" class="nav-link" data-scroll-target="#blog">Blog</a></li>
   <li><a href="#newsletter" id="toc-newsletter" class="nav-link" data-scroll-target="#newsletter">Newsletter</a></li>
   <li><a href="#laboratório-de-matemática" id="toc-laboratório-de-matemática" class="nav-link" data-scroll-target="#laboratório-de-matemática">Laboratório de Matemática</a></li>
@@ -131,7 +195,7 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">O Compêndio de Ideias do Prof. Arnaldo</h1>
+<h1 class="title">O Compêndio de Ideias do Prof.&nbsp;Arnaldo</h1>
 </div>
 
 
@@ -139,6 +203,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-title-meta">
 
     
+  
     
   </div>
   
@@ -147,20 +212,82 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<p class="lead">Pesquisa Operacional, Analytics e IA na prática.</p>
-
+<p>Pesquisa Operacional, Analytics e IA na prática.</p>
 <p>O meu nome é Arnaldo Gunzi. Atualmente, estou como Senior Staff Data Scientist na Stone e professor de Estatística, Cálculo e Otimização na XP Educação. Em mais de 200 projetos, trabalhei com equipes da Visagio, Klabin, Mercado Livre e Stone em problemas de logística, produção e cadeia de abastecimento.</p>
-
-<p><img src="./images/arnaldo_pomi.jpg" class="img-fluid"></p>
-
-
-<p>A seguir, link dos meus blogs, newsletter e algumas páginas de referência. </p>
-
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="images/arnaldo_pomi.jpg" class="img-fluid figure-img"></p>
+<figcaption>Arnaldo Gunzi</figcaption>
+</figure>
+</div>
+<section id="notas-de-aula" class="level2">
+<h2 class="anchored" data-anchor-id="notas-de-aula">Notas de aula</h2>
+<div id="listing-notas" class="quarto-listing quarto-listing-container-default">
+<div class="list quarto-listing-default">
+<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1795933722469" data-listing-reading-time-sort="1" data-listing-word-count-sort="96">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./notas/pesquisa-operacional/index.html" class="no-external">Pesquisa Operacional</a>
+</h3>
+<div class="delink listing-description"><a href="./notas/pesquisa-operacional/index.html" class="no-external">
+<p>Modelos de otimização e simulação para apoiar decisões sob restrições.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./notas/pesquisa-operacional/index.html" class="no-external">
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="1" data-listing-file-modified-sort="1795933722474" data-listing-reading-time-sort="1" data-listing-word-count-sort="101">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./notas/estatistica/index.html" class="no-external">Estatística</a>
+</h3>
+<div class="delink listing-description"><a href="./notas/estatistica/index.html" class="no-external">
+<p>Ferramentas para explorar dados, estimar parâmetros e interpretar evidências.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./notas/estatistica/index.html" class="no-external">
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="2" data-listing-file-modified-sort="1795933722479" data-listing-reading-time-sort="1" data-listing-word-count-sort="118">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./notas/estatistica-bayesiana/index.html" class="no-external">Estatística Bayesiana</a>
+</h3>
+<div class="delink listing-description"><a href="./notas/estatistica-bayesiana/index.html" class="no-external">
+<p>Atualização de incertezas à luz dos dados e previsão com distribuições posteriores.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./notas/estatistica-bayesiana/index.html" class="no-external">
+</a>
+</div>
+</div>
+<div class="quarto-post image-right" data-index="3" data-listing-file-modified-sort="1795933722483" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
+<div class="body">
+<h3 class="no-anchor listing-title">
+<a href="./notas/ensemble-methods/index.html" class="no-external">Ensemble Methods</a>
+</h3>
+<div class="delink listing-description"><a href="./notas/ensemble-methods/index.html" class="no-external">
+<p>Combinação de modelos para melhorar previsões de classificação e regressão.</p>
+</a></div>
+</div>
+<div class="metadata">
+<a href="./notas/ensemble-methods/index.html" class="no-external">
+</a>
+</div>
+</div>
+</div>
+<div class="listing-no-matching d-none">Sem itens correspondentes</div>
+</div>
 </section>
 <section id="blog" class="level2">
 <h2 class="anchored" data-anchor-id="blog">Blog</h2>
 <p><a href="https://ideiasesquecidas.com/">Ideias Esquecidas</a> reúne textos sobre matemática aplicada, tecnologia e estratégia, com uma pitada de filosofia.</p>
-<p>Blog no Medium: <a href="https://arnaldogunzi.medium.com">https://arnaldogunzi.medium.com</a></p>
+<p>Blog no Medium: <a href="https://arnaldogunzi.medium.com" class="uri">https://arnaldogunzi.medium.com</a></p>
 </section>
 <section id="newsletter" class="level2">
 <h2 class="anchored" data-anchor-id="newsletter">Newsletter</h2>
@@ -168,7 +295,7 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="laboratório-de-matemática" class="level2">
 <h2 class="anchored" data-anchor-id="laboratório-de-matemática">Laboratório de Matemática</h2>
-<p>Alguns experimentos em <a href="https://asgunzi.neocities.org/#top">https://asgunzi.neocities.org/#top</a></p>
+<p>Alguns experimentos em <a href="https://asgunzi.neocities.org/#top" class="uri">https://asgunzi.neocities.org/#top</a></p>
 </section>
 <section id="e-books" class="level2">
 <h2 class="anchored" data-anchor-id="e-books">E-Books</h2>
@@ -177,16 +304,16 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="redes-sociais" class="level2">
 <h2 class="anchored" data-anchor-id="redes-sociais">Redes Sociais</h2>
-<p>Projetos no Github: <a href="https://github.com/asgunzi">https://github.com/asgunzi</a></p>
-<p>LinkedIn: <a href="https://www.linkedin.com/in/arnaldogunzi/">https://www.linkedin.com/in/arnaldogunzi/</a></p>
+<p>Projetos no Github: <a href="https://github.com/asgunzi" class="uri">https://github.com/asgunzi</a></p>
+<p>LinkedIn: <a href="https://www.linkedin.com/in/arnaldogunzi/" class="uri">https://www.linkedin.com/in/arnaldogunzi/</a></p>
 </section>
 <section id="jogos-ilustrativos" class="level2">
 <h2 class="anchored" data-anchor-id="jogos-ilustrativos">Jogos ilustrativos</h2>
 <p><a href="https://asgunzi.github.io/Jogo_TSP/">Jogo do Caixeiro viajante</a></p>
 <p><a href="https://asgunzi.neocities.org/ArteMatematica/JogoTrim">Jogo do Trim</a></p>
 <p><a href="https://asgunzi.github.io/jogo_matching/">Jogo do Matching Problem</a></p>
-
 <p>No primeiro jogo, experimente mudar a ordem das visitas e veja o efeito na distância total. No segundo, tente encaixar os pedidos para aproveitar melhor a largura do papel.</p>
+
 
 
 </section>
@@ -217,12 +344,12 @@ ul.task-list li input[type="checkbox"] {
       // flash "checked"
       button.classList.add('code-copy-button-checked');
       var currentTitle = button.getAttribute("title");
-      button.setAttribute("title", "Copied!");
+      button.setAttribute("title", "Copiada");
       let tooltip;
       if (window.bootstrap) {
         button.setAttribute("data-bs-toggle", "tooltip");
         button.setAttribute("data-bs-placement", "left");
-        button.setAttribute("data-bs-title", "Copied!");
+        button.setAttribute("data-bs-title", "Copiada");
         tooltip = new bootstrap.Tooltip(button, 
           { trigger: "manual", 
             customClass: "code-copy-button-tooltip",
@@ -597,5 +724,5 @@ ul.task-list li input[type="checkbox"] {
 
 
 
-<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+<script src="quarto-libs/quarto-html/zenscroll-min.js"></script>
 </body></html>
