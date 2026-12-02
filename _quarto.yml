@@ -7,7 +7,7 @@ project:
 
 website:
   title: Compendium
-  favicon: images/favicon.ico
+  favicon: images/pena-infinito-favicon-final.ico
   navbar:
     background: dark
     left:
