@@ -1,6 +1,6 @@
 project:
   type: website
-  output-dir: _site
+  output-dir: docs
   lib-dir: quarto-libs
   resources:
     - images/

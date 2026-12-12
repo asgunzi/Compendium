@@ -6,9 +6,9 @@
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
-<meta name="description" content="Ferramentas para explorar dados, estimar parâmetros e interpretar evidências.">
+<meta name="description" content="Modelos de otimização e simulação para apoiar decisões sob restrições.">
 
-<title>Estatística – Compendium</title>
+<title>Pesquisa Operacional – Compendium</title>
 <style>
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
@@ -121,13 +121,13 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">Nesta página</h2>
    
   <ul>
-  <li><a href="#estatística-descritiva" id="toc-estatística-descritiva" class="nav-link active" data-scroll-target="#estatística-descritiva">Estatística descritiva</a></li>
-  <li><a href="#probabilidade-e-distribuições" id="toc-probabilidade-e-distribuições" class="nav-link" data-scroll-target="#probabilidade-e-distribuições">Probabilidade e distribuições</a></li>
-  <li><a href="#amostragem-e-distribuições-amostrais" id="toc-amostragem-e-distribuições-amostrais" class="nav-link" data-scroll-target="#amostragem-e-distribuições-amostrais">Amostragem e distribuições amostrais</a></li>
-  <li><a href="#estimação-e-intervalos-de-confiança" id="toc-estimação-e-intervalos-de-confiança" class="nav-link" data-scroll-target="#estimação-e-intervalos-de-confiança">Estimação e intervalos de confiança</a></li>
-  <li><a href="#testes-de-hipóteses" id="toc-testes-de-hipóteses" class="nav-link" data-scroll-target="#testes-de-hipóteses">Testes de hipóteses</a></li>
-  <li><a href="#regressão-linear" id="toc-regressão-linear" class="nav-link" data-scroll-target="#regressão-linear">Regressão linear</a></li>
-  <li><a href="#planejamento-de-experimentos" id="toc-planejamento-de-experimentos" class="nav-link" data-scroll-target="#planejamento-de-experimentos">Planejamento de experimentos</a></li>
+  <li><a href="#modelagem-de-decisões" id="toc-modelagem-de-decisões" class="nav-link active" data-scroll-target="#modelagem-de-decisões">Modelagem de decisões</a></li>
+  <li><a href="#programação-linear" id="toc-programação-linear" class="nav-link" data-scroll-target="#programação-linear">Programação linear</a></li>
+  <li><a href="#programação-inteira-e-mista" id="toc-programação-inteira-e-mista" class="nav-link" data-scroll-target="#programação-inteira-e-mista">Programação inteira e mista</a></li>
+  <li><a href="#redes-e-fluxos" id="toc-redes-e-fluxos" class="nav-link" data-scroll-target="#redes-e-fluxos">Redes e fluxos</a></li>
+  <li><a href="#roteirização-e-escalonamento" id="toc-roteirização-e-escalonamento" class="nav-link" data-scroll-target="#roteirização-e-escalonamento">Roteirização e escalonamento</a></li>
+  <li><a href="#heurísticas-e-meta-heurísticas" id="toc-heurísticas-e-meta-heurísticas" class="nav-link" data-scroll-target="#heurísticas-e-meta-heurísticas">Heurísticas e meta-heurísticas</a></li>
+  <li><a href="#simulação-de-eventos-discretos" id="toc-simulação-de-eventos-discretos" class="nav-link" data-scroll-target="#simulação-de-eventos-discretos">Simulação de eventos discretos</a></li>
   </ul>
 </nav>
     </div>
@@ -136,12 +136,12 @@ ul.task-list li input[type="checkbox"] {
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">Estatística</h1>
+<h1 class="title">Pesquisa Operacional</h1>
 </div>
 
 <div>
   <div class="description">
-    Ferramentas para explorar dados, estimar parâmetros e interpretar evidências.
+    Modelos de otimização e simulação para apoiar decisões sob restrições.
   </div>
 </div>
 
@@ -158,33 +158,33 @@ ul.task-list li input[type="checkbox"] {
 </header>
 
 
-<section id="estatística-descritiva" class="level2">
-<h2 class="anchored" data-anchor-id="estatística-descritiva">Estatística descritiva</h2>
-<p>Resuma dados com medidas de centro e dispersão e visualize a forma das distribuições.</p>
+<section id="modelagem-de-decisões" class="level2">
+<h2 class="anchored" data-anchor-id="modelagem-de-decisões">Modelagem de decisões</h2>
+<p>Defina as variáveis de decisão, a função objetivo e as restrições do problema.</p>
 </section>
-<section id="probabilidade-e-distribuições" class="level2">
-<h2 class="anchored" data-anchor-id="probabilidade-e-distribuições">Probabilidade e distribuições</h2>
-<p>Represente a incerteza com variáveis aleatórias e distribuições discretas ou contínuas.</p>
+<section id="programação-linear" class="level2">
+<h2 class="anchored" data-anchor-id="programação-linear">Programação linear</h2>
+<p>Modele relações lineares e interprete as soluções e os preços-sombra.</p>
 </section>
-<section id="amostragem-e-distribuições-amostrais" class="level2">
-<h2 class="anchored" data-anchor-id="amostragem-e-distribuições-amostrais">Amostragem e distribuições amostrais</h2>
-<p>Estude como uma estatística varia em amostras repetidas sob o mesmo plano amostral.</p>
+<section id="programação-inteira-e-mista" class="level2">
+<h2 class="anchored" data-anchor-id="programação-inteira-e-mista">Programação inteira e mista</h2>
+<p>Use variáveis discretas para representar escolhas de alocação, seleção e sequenciamento.</p>
 </section>
-<section id="estimação-e-intervalos-de-confiança" class="level2">
-<h2 class="anchored" data-anchor-id="estimação-e-intervalos-de-confiança">Estimação e intervalos de confiança</h2>
-<p>Estime parâmetros e interprete a cobertura de um procedimento de estimação por intervalo.</p>
+<section id="redes-e-fluxos" class="level2">
+<h2 class="anchored" data-anchor-id="redes-e-fluxos">Redes e fluxos</h2>
+<p>Represente rotas e capacidades em grafos para estudar caminhos mínimos e fluxos de custo mínimo.</p>
 </section>
-<section id="testes-de-hipóteses" class="level2">
-<h2 class="anchored" data-anchor-id="testes-de-hipóteses">Testes de hipóteses</h2>
-<p>Relacione hipóteses, valor-p, erros e poder ao avaliar evidências em uma amostra.</p>
+<section id="roteirização-e-escalonamento" class="level2">
+<h2 class="anchored" data-anchor-id="roteirização-e-escalonamento">Roteirização e escalonamento</h2>
+<p>Organize visitas e tarefas respeitando capacidades, precedências e janelas de tempo.</p>
 </section>
-<section id="regressão-linear" class="level2">
-<h2 class="anchored" data-anchor-id="regressão-linear">Regressão linear</h2>
-<p>Modele a relação entre uma variável resposta e seus preditores e examine os resíduos.</p>
+<section id="heurísticas-e-meta-heurísticas" class="level2">
+<h2 class="anchored" data-anchor-id="heurísticas-e-meta-heurísticas">Heurísticas e meta-heurísticas</h2>
+<p>Busque boas soluções quando encontrar e certificar o ótimo exige muito tempo.</p>
 </section>
-<section id="planejamento-de-experimentos" class="level2">
-<h2 class="anchored" data-anchor-id="planejamento-de-experimentos">Planejamento de experimentos</h2>
-<p>Use aleatorização, controle e replicação para estimar efeitos de intervenções.</p>
+<section id="simulação-de-eventos-discretos" class="level2">
+<h2 class="anchored" data-anchor-id="simulação-de-eventos-discretos">Simulação de eventos discretos</h2>
+<p>Compare cenários acompanhando filas, recursos e eventos ao longo do tempo.</p>
 
 
 </section>

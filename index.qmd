@@ -16,7 +16,11 @@ O meu nome é Arnaldo Gunzi. Atualmente, estou como Senior Staff Data Scientist 
 
 ## Notas de aula {#notas-de-aula}
 
+[Estatística](https://asgunzi.github.io/notas_aula_estatistica/)
+
+
 ::: {#notas}
+
 :::
 
 ## Blog {#blog}
