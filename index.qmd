@@ -15,7 +15,9 @@ Algumas notas de aulas sobre:
 
 [Estatística](https://asgunzi.github.io/notas_aula_estatistica/)
 
-[Redes Neurais e IA](https://asgunzi.github.io/notas_aulas_redes_neurais_ia/)
+[Redes Neurais e IA](https://asgunzi.github.io/notas_aula_redes_neurais_ia/)
+
+[Filosofia](https://asgunzi.github.io/notas_aula_filosofia/)
 
 
 ## Blog {#blog}
