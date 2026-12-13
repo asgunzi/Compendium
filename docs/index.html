@@ -31,8 +31,6 @@ ul.task-list li input[type="checkbox"] {
 <script src="quarto-libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="./">
 <link href="./images/pena-infinito-favicon-final.ico" rel="icon">
-<script src="quarto-libs/quarto-listing/list.min.js"></script>
-<script src="quarto-libs/quarto-listing/quarto-listing.js"></script>
 <script src="quarto-libs/quarto-html/quarto.js" type="module"></script>
 <script src="quarto-libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="quarto-libs/quarto-html/axe/axe-check.js" type="module"></script>
@@ -71,66 +69,8 @@ ul.task-list li input[type="checkbox"] {
     "search-label": "Procurar"
   }
 }</script>
-<script>
-
-  window.document.addEventListener("DOMContentLoaded", function (_event) {
-    const listingTargetEl = window.document.querySelector('#listing-notas .list');
-    if (!listingTargetEl) {
-      // No listing discovered, do not attach.
-      return; 
-    }
-
-    const options = {
-      valueNames: ['listing-title','listing-description',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
-      
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description"],
-    };
-
-    window['quarto-listings'] = window['quarto-listings'] || {};
-    window['quarto-listings']['listing-notas'] = new List('listing-notas', options);
-
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  });
-
-  window.addEventListener('hashchange',() => {
-    if (window['quarto-listing-loaded']) {
-      window['quarto-listing-loaded']();
-    }
-  })
-  </script>
 <style>html{ scroll-behavior: smooth; }</style>
 
-  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
-
-<script type="text/javascript">
-const typesetMath = (el) => {
-  if (window.MathJax) {
-    // MathJax Typeset
-    window.MathJax.typeset([el]);
-  } else if (window.katex) {
-    // KaTeX Render
-    var mathElements = el.getElementsByClassName("math");
-    var macros = [];
-    for (var i = 0; i < mathElements.length; i++) {
-      var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
-        window.katex.render(texText.data, mathElements[i], {
-          displayMode: mathElements[i].classList.contains('display'),
-          throwOnError: false,
-          macros: macros,
-          fleqn: false
-        });
-      }
-    }
-  }
-}
-window.Quarto = {
-  typesetMath
-};
-</script>
 
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -222,54 +162,9 @@ window.Quarto = {
 </div>
 <section id="notas-de-aula" class="level2">
 <h2 class="anchored" data-anchor-id="notas-de-aula">Notas de aula</h2>
+<p>Algumas notas de aulas sobre:</p>
 <p><a href="https://asgunzi.github.io/notas_aula_estatistica/">Estatística</a></p>
-<div id="listing-notas" class="quarto-listing quarto-listing-container-default">
-<div class="list quarto-listing-default">
-<div class="quarto-post image-right" data-index="0" data-listing-file-modified-sort="1795933722469" data-listing-reading-time-sort="1" data-listing-word-count-sort="96">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notas/pesquisa-operacional/index.html" class="no-external">Pesquisa Operacional</a>
-</h3>
-<div class="delink listing-description"><a href="./notas/pesquisa-operacional/index.html" class="no-external">
-<p>Modelos de otimização e simulação para apoiar decisões sob restrições.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notas/pesquisa-operacional/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="1" data-listing-file-modified-sort="1795933722479" data-listing-reading-time-sort="1" data-listing-word-count-sort="118">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notas/estatistica-bayesiana/index.html" class="no-external">Estatística Bayesiana</a>
-</h3>
-<div class="delink listing-description"><a href="./notas/estatistica-bayesiana/index.html" class="no-external">
-<p>Atualização de incertezas à luz dos dados e previsão com distribuições posteriores.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notas/estatistica-bayesiana/index.html" class="no-external">
-</a>
-</div>
-</div>
-<div class="quarto-post image-right" data-index="2" data-listing-file-modified-sort="1795933722483" data-listing-reading-time-sort="1" data-listing-word-count-sort="102">
-<div class="body">
-<h3 class="no-anchor listing-title">
-<a href="./notas/ensemble-methods/index.html" class="no-external">Ensemble Methods</a>
-</h3>
-<div class="delink listing-description"><a href="./notas/ensemble-methods/index.html" class="no-external">
-<p>Combinação de modelos para melhorar previsões de classificação e regressão.</p>
-</a></div>
-</div>
-<div class="metadata">
-<a href="./notas/ensemble-methods/index.html" class="no-external">
-</a>
-</div>
-</div>
-</div>
-<div class="listing-no-matching d-none">Sem itens correspondentes</div>
-</div>
+<p><a href="https://asgunzi.github.io/notas_aulas_redes_neurais_ia/">Redes Neurais e IA</a></p>
 </section>
 <section id="blog" class="level2">
 <h2 class="anchored" data-anchor-id="blog">Blog</h2>
@@ -300,7 +195,6 @@ window.Quarto = {
 <p><a href="https://asgunzi.neocities.org/ArteMatematica/JogoTrim">Jogo do Trim</a></p>
 <p><a href="https://asgunzi.github.io/jogo_matching/">Jogo do Matching Problem</a></p>
 <p>No primeiro jogo, experimente mudar a ordem das visitas e veja o efeito na distância total. No segundo, tente encaixar os pedidos para aproveitar melhor a largura do papel.</p>
-
 
 
 </section>

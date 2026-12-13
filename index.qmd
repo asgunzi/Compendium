@@ -1,11 +1,6 @@
 ---
 title: O Compêndio de Ideias do Prof. Arnaldo
-listing:
-  id: notas
-  contents: notas/*/index.qmd
-  type: default
-  fields: [title, description]
-  sort: "order asc"
+
 ---
 
 Pesquisa Operacional, Analytics e IA na prática.
@@ -16,12 +11,12 @@ O meu nome é Arnaldo Gunzi. Atualmente, estou como Senior Staff Data Scientist 
 
 ## Notas de aula {#notas-de-aula}
 
+Algumas notas de aulas sobre:
+
 [Estatística](https://asgunzi.github.io/notas_aula_estatistica/)
 
+[Redes Neurais e IA](https://asgunzi.github.io/notas_aulas_redes_neurais_ia/)
 
-::: {#notas}
-
-:::
 
 ## Blog {#blog}
 
